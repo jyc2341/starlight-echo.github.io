@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星屑回响 · Stardust Echo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="bg"></div>
+  <div id="charLeft" class="chara"></div>
+  <div id="charCenter" class="chara"></div>
+  <div id="charRight" class="chara"></div>
+  <div id="vignette"></div>
+
+  <!-- 标题画面 -->
+  <div id="titleScreen" class="screen">
+    <div class="title-glow">
+      <h1>星屑回响</h1>
+      <p class="subtitle">— STARDUST ECHO —</p>
+      <p class="tagline">在这个夏天，与你相遇的频率</p>
+    </div>
+    <div class="menu">
+      <button class="menu-btn" data-act="new">开始新的故事</button>
+      <button class="menu-btn" data-act="load">继续游戏</button>
+      <button class="menu-btn" data-act="gallery">结局收藏</button>
+      <button class="menu-btn" data-act="about">关于本作</button>
+    </div>
+    <p class="credit">像素美术 &amp; 程序 / WorkBuddy · 献给所有相信星光的人</p>
+  </div>
+
+  <!-- 名字输入 -->
+  <div id="nameScreen" class="screen hidden">
+    <div class="panel">
+      <h2>你叫什么名字？</h2>
+      <p class="hint">故事将从你转入星汐学园的那天开始</p>
+      <input id="playerName" type="text" maxlength="8" value="林夏" placeholder="输入名字">
+      <div class="row">
+        <button class="btn" id="nameConfirm">确定</button>
+        <button class="btn ghost" id="nameBack">返回</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 游戏主界面 -->
+  <div id="gameScreen" class="screen hidden">
+    <div id="affBar">
+      <div class="aff" data-k="xingye"><span class="face">星</span><span class="heart">♡</span></div>
+      <div class="aff" data-k="jiangche"><span class="face">澈</span><span class="heart">♡</span></div>
+      <div class="aff" data-k="shenyan"><span class="face">砚</span><span class="heart">♡</span></div>
+    </div>
+    <div id="saveStrip">
+      <button title="快速存档">Q存</button>
+      <button title="快速读档">Q读</button>
+      <button title="存档">存档</button>
+      <button title="读档">读档</button>
+      <button title="回顾">回顾</button>
+      <button title="自动播放">AUTO</button>
+      <button title="返回标题">标题</button>
+    </div>
+    <div id="dialogue" class="dialogue">
+      <div id="speaker" class="speaker"></div>
+      <div id="text" class="text"></div>
+      <div id="nextHint" class="next-hint">▼</div>
+    </div>
+    <div id="choices" class="choices hidden"></div>
+    <div id="logPanel" class="log-panel hidden">
+      <h3>对话回顾</h3>
+      <div id="logList"></div>
+      <button class="btn" id="logClose">关闭</button>
+    </div>
+    <div id="savePanel" class="save-panel hidden">
+      <h3 id="saveTitle">存档</h3>
+      <div id="slots"></div>
+      <button class="btn" id="saveClose">关闭</button>
+    </div>
+  </div>
+
+  <!-- 结局画面 -->
+  <div id="endScreen" class="screen hidden">
+    <div class="end-card">
+      <p class="end-label">ENDING</p>
+      <h2 id="endTitle"></h2>
+      <p id="endDesc"></p>
+      <div class="row">
+        <button class="btn" id="endRestart">再来一次</button>
+        <button class="btn ghost" id="endTitleBtn">返回标题</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 收藏 / 关于 -->
+  <div id="galleryScreen" class="screen hidden">
+    <div class="panel wide">
+      <h2>结局收藏</h2>
+      <div id="endList" class="end-list"></div>
+      <button class="btn" id="galleryBack">返回</button>
+    </div>
+  </div>
+  <div id="aboutScreen" class="screen hidden">
+    <div class="panel wide">
+      <h2>关于本作</h2>
+      <p>《星屑回响》是一部短篇乙女向像素 Galgame。</p>
+      <p>你将扮演转入星汐学园的少女，在天文学社筹备流星观测祭的过程中，与三位性格迥异的少年相遇、相识、相知。你的每一个选择，都会改变故事流向何方。</p>
+      <p class="hint">三位可攻略角色：陆星野 · 江澈 · 沈砚<br>共计 8 个结局等待你发现。</p>
+      <button class="btn" id="aboutBack">返回</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+</div>
+<script src="story.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
