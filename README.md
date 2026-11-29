@@ -5,7 +5,8 @@
 ## 特性
 
 - 三位可攻略男主：陆星野（冷酷天文社长）、江澈（阳光青梅竹马）、沈砚（神秘小提琴手）
-- 8 个结局（3 个 Good End、3 个 Normal End、友情 End、孤独 End）
+- 11 个结局（3 True End、3 Good End、3 Normal End、友情 End、孤独 End）
+- 一周校园日常共同线：社团初体验、便当、雨天共伞、图书馆音乐、观测祭前夜
 - 好感度系统、选项分支、打字机对话、AUTO 自动播放
 - 快速存读档、3 个存档槽、对话回顾、结局收藏
 - 全部美术为 1000×1000 像素画，由代码绘制生成
@@ -59,7 +60,7 @@ gh api -X PUT repos/你的用户名/starlight-echo/pages \
 starlight-echo/
 ├── index.html          # 游戏入口
 ├── style.css           # 界面样式
-├── story.js            # 剧情脚本（109 个节点）
+├── story.js            # 剧情脚本（209 个节点）
 ├── game.js             # 游戏引擎
 ├── assets/             # 1000×1000 像素美术（10 张 PNG）
 └── art/                # 绘图源码（seedimage-draw 脚本）
